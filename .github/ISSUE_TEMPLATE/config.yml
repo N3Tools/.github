@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: N3 Voice guide
+    url: https://n3tools.github.io/voice/guide/
+    about: Installation, shortcuts and fixes for common problems.
+  - name: Security problem in N3 Voice
+    url: https://github.com/DemonicPsychoII/PrivateFlow/security/advisories/new
+    about: Report it privately.
